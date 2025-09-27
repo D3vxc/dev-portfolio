@@ -1,0 +1,14 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 19 Apr 2025 18:46:04 at https://theme-land.com/brilio/demo/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://theme-land.com/brilio/demo/index.html -O1 "C:\Users\k.k\Desktop\work\personal\Dev_Portfolio" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:46:32	Error: 	"Not Found" (404) at link https://theme-land.com/brilio/demo/assets/fonts/icons/Icons-Line.svg?v=2.4.0 (from https://theme-land.com/brilio/demo/assets/css/vendor/icons.min.css)
+18:46:32	Error: 	"Not Found" (404) at link https://theme-land.com/brilio/demo/assets/images/favicon.ico (from https://theme-land.com/brilio/demo/assets/css/vendor/gallery.min.css)
+18:46:32	Error: 	"Not Found" (404) at link https://theme-land.com/brilio/demo/assets/images/loading.gif (from https://theme-land.com/brilio/demo/assets/css/vendor/gallery.min.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 28 seconds : 84 links scanned, 80 files written (6371615 bytes overall) [4496869 bytes received at 160602 bytes/sec], 2877565 bytes transferred using HTTP compression in 33 files, ratio 29%, 16.8 requests per connection
+(3 errors, 0 warnings, 0 messages)
